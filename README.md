@@ -6,16 +6,20 @@ This neovim plugin fulfill the function of auto-switch-input with pure lua , whi
 
 Leaving insert mode , input will change to english mode . Input will restore to the previous input state which leaving insert mode .
 
-| Test Item| Name |
+|Environment | Name |
 |--------------- | --------------- |
-| os   | windows 10/11|
-| input   | MSpinyin/sogou pinyin   |
+| OS   | windows 10/11|
+| Input Method   | MSpinyin / Sogou Pinyin   |
 
-## Lazyvim ----------
+## Install by Lazyvim ----------
 
 ```lua
-{
-  "owenstake/auto-switch-input-pure-lua.nvim"
-  opt = {}
-}
+  {
+    "owenstake/auto-switch-input-pure-lua.nvim",
+    config = true,   -- trigger M.setup()
+  },
 ```
+
+## Basic Idea
+
+Control Input and IME by win32 API by DLL calling.
