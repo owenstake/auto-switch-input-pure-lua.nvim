@@ -1,7 +1,9 @@
 local M = {}
 
 function M.setup()
+	print("auto ======================")
 	if vim.fn.has("win32") == 0 then
+		error("This plugin only works on windows OS")
 		return
 	end
 
