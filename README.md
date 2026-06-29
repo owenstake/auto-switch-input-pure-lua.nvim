@@ -1,11 +1,14 @@
 # auto-switch-input-pure-lua.nvim
 
 Auto switch IME on windows 10/11 with pure lua script. Do not need im-select.exe any more.
-
 This neovim plugin fulfill the function of auto-switch-input with pure lua , which has better performance than im-select.exe based plugin.
 
+This plugin is suitable for chinese/japanese/korean input.
+
+# Function detail
 Leaving insert mode , input will change to english mode . Input will restore to the previous input state which leaving insert mode .
 
+# Tested Environment
 |Environment | Name |
 |--------------- | --------------- |
 | OS   | windows 10/11|
@@ -21,6 +24,6 @@ Leaving insert mode , input will change to english mode . Input will restore to 
   },
 ```
 
-## Basic Idea
+## Basic technical idea
 
 Control Input and IME by win32 API by DLL calling.
