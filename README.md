@@ -11,7 +11,7 @@ Leaving insert mode , input will change to english mode . Input will restore to 
 | OS   | windows 10/11|
 | Input Method   | MSpinyin / Sogou Pinyin   |
 
-## Install by Lazyvim ----------
+## Install by Lazyvim
 
 ```lua
   {
