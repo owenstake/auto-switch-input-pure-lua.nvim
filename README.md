@@ -16,6 +16,7 @@ Leaving insert mode , input will change to english mode . Input will restore to 
 ```lua
   {
     "owenstake/auto-switch-input-pure-lua.nvim",
+    cond = vim.uv.os_uname().sysname == "Windows_NT",
     config = true,   -- trigger M.setup()
   },
 ```
